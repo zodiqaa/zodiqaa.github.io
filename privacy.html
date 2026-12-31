@@ -86,7 +86,7 @@ nav a {
 
 <div class="divider"></div>
 
-<p>Last updated: December 31, 2026</p>
+<p>Last updated: January 1, 2027</p>
 
 <p>
 Aramea is designed around personal privacy,
@@ -146,6 +146,13 @@ or provide developer-operated cloud
 synchronisation of personal journal data.
 </p>
 
+<p>
+You may independently choose to store
+encrypted backup files using your device's
+file storage or a third-party cloud
+storage service.
+</p>
+
 <h2>4. Encryption and device security</h2>
 
 <p>
@@ -154,6 +161,20 @@ AES-256-GCM encryption to protect saved
 personal app data, with encryption keys
 managed through the device's operating system
 security facilities.
+</p>
+
+<p>
+The encrypted backup feature uses
+AES-256-GCM encryption and
+PBKDF2-HMAC-SHA256 password-based
+key derivation.
+</p>
+
+<p>
+Backup encryption and decryption are
+performed locally on supported devices.
+Backup passwords are not stored by Aramea
+or transmitted to ZODIQA.
 </p>
 
 <p>
@@ -173,8 +194,8 @@ biometric information.
 <p>
 No security system can guarantee absolute
 protection. Users should maintain appropriate
-device security and keep their operating
-system updated.
+device security, choose strong backup passwords
+and keep their operating system updated.
 </p>
 
 <h2>5. Information about other people</h2>
@@ -215,36 +236,99 @@ lock screen.
 <h2>7. Backups, exports and data loss</h2>
 
 <p>
-Your device's operating system may include
-app data in its backup or device migration
-services, depending on the platform,
+Aramea provides a manual, password-protected
+encrypted backup and restore feature on
+supported native versions of the application.
+</p>
+
+<p>
+Encrypted backups may include user-created
+profiles, journal entries, relationships,
+connection preferences, notification
+preferences and relevant application settings.
+</p>
+
+<p>
+Example data and device-specific security
+credentials are excluded from portable
+encrypted backups.
+</p>
+
+<p>
+You choose where your encrypted backup
+files are saved. This may include local
+device storage, iCloud Drive or another
+compatible file storage service.
+</p>
+
+<p>
+ZODIQA does not operate a backup server,
+receive your backup files automatically
+or have access to your backup password.
+</p>
+
+<p>
+Your backup password is required to decrypt
+and restore the contents of an encrypted
+backup. Forgotten backup passwords cannot
+be recovered or reset by ZODIQA.
+</p>
+
+<p>
+Restoring an encrypted backup replaces
+the current personal app data after
+successful authentication, validation
+and explicit user confirmation.
+</p>
+
+<p>
+Device-specific security settings and
+operating system permissions may need
+to be configured separately on a new device.
+</p>
+
+<p>
+Your device's operating system may also
+include app data in its backup or device
+migration services, depending on the platform,
 operating system, app configuration and
 your device settings.
 </p>
 
 <p>
-The availability of backups and the ability
-to restore encrypted app data may vary
-between devices and platforms.
+Backup and restoration capabilities may
+vary between devices, platforms and
+application versions.
 </p>
 
 <p>
-Aramea currently offers a plain-text journal
-export. Exported text files are not encrypted
-by Aramea and should be stored securely.
+Aramea also offers a separate plain-text
+journal export. Exported text files are
+not encrypted by Aramea and should
+be stored securely.
 </p>
 
 <p>
-A journal export is not a complete backup
-of your app data. The current version does
-not provide a standalone portable backup
-and restore feature for all app data.
+A plain-text journal export is not a
+complete application backup and cannot
+be used to restore all app data.
 </p>
 
 <p>
-Deleting the app, losing your device or
-losing access to encryption keys may result
-in permanent loss of locally stored data.
+Deleting information within Aramea does
+not automatically delete previously
+created backup files or journal exports.
+You are responsible for managing and
+deleting those files from your chosen
+storage locations.
+</p>
+
+<p>
+Deleting the app, losing your device,
+losing access to encryption keys or
+forgetting your backup password may
+result in permanent data loss if no
+accessible backup is available.
 Successful recovery cannot be guaranteed.
 </p>
 
@@ -284,7 +368,8 @@ comply with applicable legal obligations.
 
 <p>
 Please do not send sensitive journal entries,
-passwords or unnecessary personal information
+backup files, backup passwords, encryption
+keys or unnecessary personal information
 when requesting support.
 </p>
 
@@ -297,9 +382,18 @@ purposes and applicable legal requirements.
 <h2>10. Third-party services</h2>
 
 <p>
-Apple, Google, email providers and website
-hosting providers may process information
-when you use their respective services.
+Apple, Google, email providers, file storage
+providers and website hosting providers
+may process information when you use
+their respective services.
+</p>
+
+<p>
+If you choose to save an encrypted backup
+or journal export using a third-party
+storage service, that service may process
+the file and associated metadata in
+accordance with its own privacy policy.
 </p>
 
 <p>
@@ -336,9 +430,15 @@ privacy laws, you may have the right to:
 <p>
 Information stored exclusively on your device
 can be managed through the app's available
-editing, deletion and export features.
+editing, deletion, export and encrypted
+backup features.
+</p>
+
+<p>
 ZODIQA cannot directly retrieve personal
-records that remain exclusively on your device.
+records that remain exclusively on your
+device or independently access encrypted
+backup files stored in locations you control.
 </p>
 
 <p>
@@ -388,7 +488,7 @@ zodiqaa@gmail.com</a>
 <a href="terms.html">Terms of Use</a>
 </nav>
 
-<p>&copy; 2026 ZODIQA. All rights reserved.</p>
+<p>&copy; 2027 ZODIQA. All rights reserved.</p>
 
 </footer>
 
